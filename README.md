@@ -1,35 +1,36 @@
 # jest-webdriverio-standalone-boilerplate
 
-> Modern WebdriverIO Jest boilerplate with Wiremock, TypeScript, and ESLint
+> Modern WebdriverIO Jest boilerplate with TypeScript, and ESLint
 
 ## Features
 
 - ✅ **WebdriverIO 9** - Latest WebDriver automation framework
-- ✅ **Jest 29** - Modern JavaScript testing framework  
+- ✅ **Jest 29** - Modern JavaScript testing framework
 - ✅ **TypeScript 5** - Full TypeScript support with strict mode
 - ✅ **expect-webdriverio 5** - WebdriverIO-specific Jest matchers
 - ✅ **ESLint** - Code linting with TypeScript, Jest, and WebdriverIO rules
-- ✅ **Wiremock 7** - HTTP service virtualization for testing
 - ✅ **ES Modules** - Modern module system support
 
 ## Prerequisites
 
-- **Node.js** 18+ 
-- **Java** (for Wiremock service)
+- **Node.js** 18+
 
 ## Quick Start
 
 1. **Install dependencies**
+
    ```bash
    npm ci
    ```
 
 2. **Run tests**
+
    ```bash
    npm test
    ```
 
 3. **Lint code**
+
    ```bash
    npm run lint
    ```
@@ -51,11 +52,9 @@
 
 ```
 ├── __tests__/           # Test files
-│   ├── test1.spec.ts    # WebdriverIO comprehensive tests
-│   └── wiremock-service.spec.ts
-├── __stubs__/           # Wiremock stubs/mappings
+│   └── test1.spec.ts    # WebdriverIO comprehensive tests
 ├── eslint.config.mjs    # ESLint configuration
-├── jest.config.mjs      # Jest configuration  
+├── jest.config.mjs      # Jest configuration
 ├── global.d.ts          # Global TypeScript declarations
 └── wdio.conf.ts         # WebdriverIO configuration
 ```
@@ -65,13 +64,14 @@
 **Project Type**: ES Modules (`"type": "module"`)
 
 **Key Dependencies:**
+
 - **webdriverio**: `^9.16.2` - WebDriver automation
 - **jest**: `^29.7.0` - Testing framework
 - **expect-webdriverio**: `5.3.5` (yalc-linked) - WebdriverIO Jest matchers
 - **typescript**: `^5.8.3` - TypeScript compiler
-- **wdio-wiremock-service**: `^7.0.2` - Wiremock integration
 
 **Development Tools:**
+
 - **eslint**: `^9.30.1` with TypeScript, Jest, and WebdriverIO plugins
 - **@typescript-eslint**: `^8.35.1` - TypeScript ESLint rules
 - **eslint-plugin-jest**: `^29.0.1` - Jest-specific linting rules
@@ -89,5 +89,4 @@
 
 - This project uses **ES modules** (`"type": "module"`)
 - WebdriverIO expect matchers are async and should be awaited
-- Wiremock service runs on port 8080 during tests
 - ESLint enforces `no-floating-promises` to catch unawaited async calls

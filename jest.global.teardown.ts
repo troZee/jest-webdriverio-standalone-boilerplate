@@ -1,3 +1,1 @@
-export default async function () {
-  await globalThis.wiremockLauncher.onComplete();
-}
+export default async function () {}

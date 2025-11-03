@@ -1,7 +1,7 @@
 {
   "name": "wdio-jest",
   "version": "2.0.0",
-  "description": "WebdriverIO boilerplate using WebdriverIO, Jest and Wiremock",
+  "description": "WebdriverIO boilerplate using WebdriverIO, Jest",
   "type": "module",
   "scripts": {
     "test": "NODE_OPTIONS=--experimental-vm-modules jest",
@@ -22,7 +22,6 @@
     "node-fetch": "^3.3.2",
     "ts-jest": "^29.4.0",
     "typescript": "^5.8.3",
-    "wdio-wiremock-service": "^7.0.2",
     "webdriverio": "^9.16.2"
   },
   "devDependencies": {

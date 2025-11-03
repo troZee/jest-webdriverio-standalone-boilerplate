@@ -24,7 +24,6 @@ export default [
         console: 'readonly',
         process: 'readonly',
         WebdriverIO: 'readonly',
-        wiremockLauncher: 'readonly',
       },
     },
     plugins: {
