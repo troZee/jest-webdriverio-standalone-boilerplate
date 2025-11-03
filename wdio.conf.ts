@@ -1,12 +1,12 @@
-import { RemoteOptions } from "webdriverio";
 
 const args = [];
-const headless = !!process.env.HEADLESS;
+// const headless = !!process.env.HEADLESS;
+const headless = true; // For demonstration purposes, set to true
 if (headless) {
   args.push("--headless");
 }
 
-export const config: RemoteOptions = {
+export const config = {
   capabilities: {
     browserName: "chrome",
     "goog:chromeOptions": {
@@ -14,5 +14,5 @@ export const config: RemoteOptions = {
     },
   },
   waitforTimeout: 15000,
-  logLevel: "silent",
+  logLevel: "silent" as const,
 };

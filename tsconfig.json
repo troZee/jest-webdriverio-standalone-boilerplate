@@ -1,8 +1,8 @@
 {
   "compilerOptions": {
     // build
-    "target": "es5",
-    "module": "commonjs",
+    "target": "ES2022",
+    "module": "ESNext",
     "moduleResolution": "Node",
     "skipLibCheck": true,
     "noEmit": true,
@@ -16,5 +16,6 @@
     "noFallthroughCasesInSwitch": true,
     "forceConsistentCasingInFileNames": true
   },
-  "include": ["__tests__", "*.ts"]
+  "include": ["__tests__", "*.ts"],
+  "exclude": [ ".history", "node_modules" ]
 }
